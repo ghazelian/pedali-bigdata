@@ -6,3 +6,4 @@ trips_history.jsonl
 notes.txt
 notebooks/producer.py
 notebooks/stations.json
+notebooks/spark-warehouse/
