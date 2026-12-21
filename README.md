@@ -167,15 +167,3 @@ docker exec -it minio mc ls --recursive local/lake/
 docker exec -it kafka /opt/kafka/bin/kafka-consumer-groups.sh \
   --bootstrap-server localhost:9092 --describe --all-groups
 ```
-
----
-
-## Publication du projet
-
-Une fois le fichier `README.md` enregistré et vérifié :
-
-```bash
-git add README.md
-git commit -m "docs: update README with Jalon 2 instructions"
-git push origin main
-```
